@@ -9,6 +9,11 @@ git clone --branch rados-dataset-dev https://github.com/uccross/arrow
 ```bash
 cd arrow/
 
-# this can be run iteratively while making changes to the source code.
+export UBUNTU=20.04
+
+# for building and running C++ integration tests
 docker-compose run ubuntu-cpp-cls 
+
+# for building and running Python integration tests
+docker-compose run ubuntu-python-cls 
 ```
