@@ -5,15 +5,19 @@ Note: Make sure [docker](https://docs.docker.com/engine/install/) and [docker-co
 git clone --branch rados-dataset-dev https://github.com/uccross/arrow
 ```
 
+2. Install Archery, the daily development tool by the Apache Arrow community.
+```bash
+cd arrow
+pip install -e dev/archery
+```
+
 2. Change into the project root and do the following. 
 ```bash
-cd arrow/
-
 export UBUNTU=20.04
 
 # for building and running C++ integration tests
-docker-compose run ubuntu-cpp-cls 
+archery docker run ubuntu-cpp-cls 
 
 # for building and running Python integration tests
-docker-compose run ubuntu-python-cls 
+archery docker run ubuntu-python-cls 
 ```
